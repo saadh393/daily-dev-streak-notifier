@@ -1,2 +1,4 @@
 *.png
 *.json
+config.bat
+node_modules
